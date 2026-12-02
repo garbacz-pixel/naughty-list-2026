@@ -42,7 +42,6 @@ def join():
   c.execute('SELECT id FROM state WHERE id=1 FOR UPDATE')
   if c.execute('SELECT revealed FROM state').fetchone()['revealed']:return jsonify(error='Game finished'),409
   if c.execute('SELECT id FROM players WHERE id=%s',(session.get('player',''),)).fetchone():return jsonify(ok=True)
-  if c.execute('SELECT COUNT(*) AS n FROM players').fetchone()['n']>=7:return jsonify(error='All seven places are taken'),409
   token=secrets.token_hex(16)
   try:c.execute('INSERT INTO players VALUES (%s,%s,NULL)',(token,name))
   except psycopg.IntegrityError:c.rollback();return jsonify(error='Name already taken'),409
@@ -63,7 +62,15 @@ def reveal():
  if not session.get('host'):return jsonify(error='Host only'),403
  with db() as c:
   c.execute('SELECT id FROM state WHERE id=1 FOR UPDATE')
-  if c.execute('SELECT COUNT(*) AS n FROM players WHERE answers IS NOT NULL').fetchone()['n']!=7:return jsonify(error='Wait for all seven submissions'),409
+  if not c.execute('SELECT COUNT(*) AS n FROM players WHERE answers IS NOT NULL').fetchone()['n']:return jsonify(error='Wait for at least one submission'),409
   c.execute('UPDATE state SET revealed=1')
+ return jsonify(ok=True)
+@app.post('/api/reset')
+def reset():
+ if not session.get('host'):return jsonify(error='Host only'),403
+ with db() as c:
+  c.execute('SELECT id FROM state WHERE id=1 FOR UPDATE')
+  c.execute('DELETE FROM players')
+  c.execute('UPDATE state SET revealed=0')
  return jsonify(ok=True)
 if __name__=='__main__':app.run(host='0.0.0.0',port=int(os.environ.get('PORT',8000)))
