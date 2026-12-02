@@ -1,362 +1,362 @@
 [
   [
     "Santa's Sack",
-    "In Love Actually, what does Harry buy Mia?",
+    "Which country donates the Trafalgar Square Christmas tree each year?",
     [
-      "A silk scarf",
-      "A gold necklace",
-      "A diamond ring",
-      "A bottle of perfume"
+      "Sweden",
+      "Norway",
+      "Denmark",
+      "Finland"
     ],
     1,
-    "A gold necklace. The Joni Mitchell CD was not the problem."
+    "Norway, a tradition of thanks for British wartime support."
   ],
   [
     "Santa's Sack",
-    "Which monarch delivered the first televised Christmas broadcast in 1957?",
+    "Who commissioned the first commercial Christmas card in Britain in 1843?",
     [
-      "George VI",
-      "Edward VIII",
-      "Elizabeth II",
-      "George V"
+      "Charles Dickens",
+      "Prince Albert",
+      "Henry Cole",
+      "John Ruskin"
     ],
     2,
-    "Elizabeth II. Before anyone could fast-forward the royal speech."
+    "Henry Cole. The original festive group message."
   ],
   [
     "Santa's Sack",
-    "In the original 1984 Band Aid recording, who sings the opening line?",
+    "Which monarch gave the first royal Christmas radio broadcast in 1932?",
+    [
+      "George V",
+      "George VI",
+      "Edward VIII",
+      "Elizabeth II"
+    ],
+    0,
+    "George V, with a speech written by Rudyard Kipling."
+  ],
+  [
+    "Santa's Sack",
+    "The poinsettia is native to which country?",
+    [
+      "Italy",
+      "Mexico",
+      "Spain",
+      "Canada"
+    ],
+    1,
+    "Mexico. Rather warmer than a British December."
+  ],
+  [
+    "Santa's Sack",
+    "How many gifts in total are given across all verses of The Twelve Days of Christmas, counting repeats?",
+    [
+      "78",
+      "144",
+      "364",
+      "412"
+    ],
+    2,
+    "364. Someone seriously overdid the Secret Santa budget."
+  ],
+  [
+    "Santa's Sack",
+    "What is the traditional date of Twelfth Night when Christmas Day is counted as day one?",
+    [
+      "5 January",
+      "6 January",
+      "31 December",
+      "2 January"
+    ],
+    0,
+    "5 January, under that counting convention. Time to tackle the decorations."
+  ],
+  [
+    "Jingle Your Bells",
+    "Which act had the UK Christmas number one in 1994 with Stay Another Day?",
+    [
+      "Take That",
+      "Boyzone",
+      "East 17",
+      "Wet Wet Wet"
+    ],
+    2,
+    "East 17. White puffa jackets at the ready."
+  ],
+  [
+    "Jingle Your Bells",
+    "Who sings the opening line on the original 1984 Band Aid recording?",
     [
       "Paul Young",
       "George Michael",
-      "Sting",
-      "Bono"
+      "Bono",
+      "Sting"
     ],
     0,
-    "Paul Young opens the song."
+    "Paul Young. An excellent excuse to revisit the hairstyles."
   ],
   [
-    "Santa's Sack",
-    "Which country gives London its Trafalgar Square Christmas tree each year?",
+    "Jingle Your Bells",
+    "Which song beat Last Christmas to the UK Christmas number one in 1984?",
     [
-      "Sweden",
-      "Finland",
-      "Denmark",
-      "Norway"
-    ],
-    3,
-    "Norway, in gratitude for British support during the Second World War."
-  ],
-  [
-    "Santa's Sack",
-    "What is the name of the building in Die Hard?",
-    [
-      "Fox Plaza",
-      "Nakatomi Plaza",
-      "Century Tower",
-      "Takagi Tower"
+      "The Power of Love",
+      "Do They Know It’s Christmas?",
+      "Merry Christmas Everyone",
+      "Thank God It’s Christmas"
     ],
     1,
-    "Nakatomi Plaza. Yes, we are counting it as a Christmas film."
+    "Do They Know It’s Christmas? by Band Aid."
   ],
   [
-    "Santa's Sack",
-    "Which of these is NOT one of the gifts in The Twelve Days of Christmas?",
+    "Jingle Your Bells",
+    "Which singer duets with Shane MacGowan on Fairytale of New York?",
     [
-      "Ten lords a-leaping",
-      "Nine ladies dancing",
-      "Seven swans a-swimming",
-      "Six ducks a-diving"
+      "Annie Lennox",
+      "Alison Moyet",
+      "Sinead O’Connor",
+      "Kirsty MacColl"
     ],
     3,
-    "Six geese a-laying, not ducks a-diving."
+    "Kirsty MacColl. The festive duet that doubles as an argument."
   ],
   [
-    "Back in Our Day",
-    "What was the Spice Girls' original group name?",
+    "Jingle Your Bells",
+    "In which year was Mariah Carey’s All I Want for Christmas Is You first released?",
     [
-      "Touch",
-      "Sugar",
-      "Spice Up",
-      "Girl Talk"
+      "1991",
+      "1994",
+      "1997",
+      "2000"
+    ],
+    1,
+    "1994. It has been following us around the shops ever since."
+  ],
+  [
+    "Jingle Your Bells",
+    "Which band recorded the 1973 hit I Wish It Could Be Christmas Everyday?",
+    [
+      "Wizzard",
+      "Slade",
+      "Mud",
+      "Sweet"
     ],
     0,
-    "Touch. Girl power was still under construction."
+    "Wizzard, featuring Roy Wood."
   ],
   [
-    "Back in Our Day",
-    "Which year did Bridget Jones's Diary first reach UK cinemas?",
+    "Netflix & Mince Pies",
+    "What is the fictional gangster film Kevin watches in Home Alone?",
     [
-      "1998",
-      "1999",
-      "2001",
-      "2003"
+      "Angels with Dirty Faces",
+      "Little Caesar",
+      "Angels with Filthy Souls",
+      "The Public Enemy"
     ],
     2,
-    "2001. The enormous knickers are timeless."
+    "Angels with Filthy Souls, made specially for Home Alone."
   ],
   [
-    "Back in Our Day",
-    "Which Gladiator was known as Michael Van Wijk?",
+    "Netflix & Mince Pies",
+    "What is Jude Law’s character called in The Holiday?",
     [
-      "Hunter",
-      "Wolf",
-      "Warrior",
-      "Cobra"
+      "Miles",
+      "Graham",
+      "Jasper",
+      "Arthur"
     ],
     1,
-    "Wolf. The original pantomime villain of Saturday night."
+    "Graham. A very popular reason to rewatch the film."
   ],
   [
-    "Back in Our Day",
-    "In which town is the original UK series of The Office set?",
+    "Netflix & Mince Pies",
+    "In the 1996 Only Fools and Horses Christmas special Time on Our Hands, what makes Del and Rodney millionaires?",
     [
-      "Reading",
-      "Swindon",
-      "Watford",
-      "Slough"
+      "A painting",
+      "A rare coin",
+      "A vintage car",
+      "An antique watch"
     ],
     3,
-    "Slough is the real town where the fictional office is based."
+    "An antique pocket watch. Lovely jubbly."
   ],
   [
-    "Back in Our Day",
-    "Which singer released the 1997 hit Torn?",
+    "Netflix & Mince Pies",
+    "Who plays the Prime Minister in Love Actually?",
     [
-      "Alanis Morissette",
-      "Natalie Imbruglia",
-      "Sheryl Crow",
-      "Meredith Brooks"
-    ],
-    1,
-    "Natalie Imbruglia."
-  ],
-  [
-    "Back in Our Day",
-    "Who played the original Tracy Beaker in the BBC series?",
-    [
-      "Dani Harmer",
-      "Hannah Tointon",
-      "Lacey Turner",
-      "Kara Tointon"
+      "Hugh Grant",
+      "Colin Firth",
+      "Alan Rickman",
+      "Liam Neeson"
     ],
     0,
-    "Dani Harmer. Just don't tell her to bog off."
+    "Hugh Grant. Bonus points in spirit for remembering the dancing."
   ],
   [
-    "Get Your Mind Out of the Gutter",
-    "What has a shaft, a head and is driven into wood?",
+    "Netflix & Mince Pies",
+    "In the 2019 Gavin & Stacey Christmas special, who proposes marriage?",
     [
-      "A hinge",
-      "A washer",
-      "A nail",
-      "A bracket"
+      "Smithy",
+      "Gavin",
+      "Nessa",
+      "Pam"
     ],
     2,
-    "A nail. Whatever you were thinking, keep it to yourself."
+    "Nessa. Oh, what’s occurring?"
   ],
   [
-    "Get Your Mind Out of the Gutter",
-    "What kitchen utensil has a balloon-shaped wire head and gets vigorously beaten around a bowl?",
+    "Netflix & Mince Pies",
+    "Which actor plays Scrooge in The Muppet Christmas Carol?",
     [
-      "A ladle",
-      "A whisk",
-      "A spatula",
-      "A sieve"
+      "Patrick Stewart",
+      "Michael Caine",
+      "Albert Finney",
+      "Ian McKellen"
     ],
     1,
-    "A whisk. Strictly baking-related."
+    "Michael Caine, taking his Muppet colleagues very seriously."
   ],
   [
-    "Get Your Mind Out of the Gutter",
-    "What is the name for the little plastic or metal tip on the end of a shoelace?",
+    "Naughty or Nice",
+    "What festive item do two people pull apart, hoping to get the bigger end?",
     [
-      "Ferrule",
-      "Grommet",
-      "Eyelet",
-      "Aglet"
+      "A Christmas cracker",
+      "A candy cane",
+      "A ribbon",
+      "A paper chain"
+    ],
+    0,
+    "A Christmas cracker. Keep it classy."
+  ],
+  [
+    "Naughty or Nice",
+    "What festive decoration was traditionally made from thin strips of real silver?",
+    [
+      "Baubles",
+      "Tinsel",
+      "Wreaths",
+      "Paper stars"
+    ],
+    1,
+    "Tinsel. Rather more expensive than the stuff in the loft."
+  ],
+  [
+    "Naughty or Nice",
+    "What hangs above your head and has traditionally been an excuse for a Christmas kiss?",
+    [
+      "Holly",
+      "Ivy",
+      "Rosemary",
+      "Mistletoe"
     ],
     3,
-    "An aglet. Size isn't everything."
+    "Mistletoe. A kiss is always optional, of course."
   ],
   [
-    "Get Your Mind Out of the Gutter",
-    "Which cocktail is made with vodka, peach schnapps, orange juice and cranberry juice?",
+    "Naughty or Nice",
+    "What gets stuffed, tied up and roasted, and has a wishbone?",
     [
-      "Sex on the Beach",
-      "Pornstar Martini",
-      "Woo Woo",
-      "Cosmopolitan"
-    ],
-    0,
-    "Sex on the Beach. The cocktail, obviously."
-  ],
-  [
-    "Get Your Mind Out of the Gutter",
-    "What word describes the opening in a needle through which thread passes?",
-    [
-      "Mouth",
-      "Socket",
-      "Eye",
-      "Loop"
+      "A Christmas pudding",
+      "A beef joint",
+      "A turkey",
+      "A gammon joint"
     ],
     2,
-    "The eye. Threading it gets no easier with age."
+    "A turkey. What were you thinking?"
   ],
   [
-    "Get Your Mind Out of the Gutter",
-    "What is the name of the small metal ring that reinforces a hole in fabric?",
+    "Naughty or Nice",
+    "In the song Santa Baby, which luxury car brand is requested in light blue?",
     [
-      "A bobbin",
-      "An eyelet",
-      "A thimble",
-      "A shuttle"
-    ],
-    1,
-    "An eyelet. A little extra reinforcement never hurts."
-  ],
-  [
-    "Prosecco & Poor Decisions",
-    "What is Mr Big's full name in Sex and the City?",
-    [
-      "John James Preston",
-      "James John Peterson",
-      "Jack James Preston",
-      "John Peter James"
+      "Cadillac",
+      "Bentley",
+      "Rolls-Royce",
+      "Mercedes-Benz"
     ],
     0,
-    "John James Preston. A lot of drama for three names."
+    "A Cadillac. Someone has expensive taste."
   ],
   [
-    "Prosecco & Poor Decisions",
-    "Which designer created Madonna's famous cone bra for the Blond Ambition tour?",
+    "Naughty or Nice",
+    "Which festive figure is traditionally said to punish naughty children in Alpine folklore?",
     [
-      "Versace",
-      "Vivienne Westwood",
-      "Thierry Mugler",
-      "Jean Paul Gaultier"
+      "Jack Frost",
+      "Krampus",
+      "The Yule Goat",
+      "Father Time"
+    ],
+    1,
+    "Krampus. Suddenly the naughty list sounds rather serious."
+  ],
+  [
+    "Christmas After Dark",
+    "Which spirit is traditionally used to flame a British Christmas pudding?",
+    [
+      "Gin",
+      "Vodka",
+      "Tequila",
+      "Brandy"
     ],
     3,
-    "Jean Paul Gaultier. Not exactly everyday support wear."
+    "Brandy. The pudding is not the only thing getting lit."
   ],
   [
-    "Prosecco & Poor Decisions",
-    "Which grape is primarily used to make Prosecco?",
+    "Christmas After Dark",
+    "Which country is famous for its KFC Christmas dinner tradition?",
     [
-      "Chardonnay",
-      "Glera",
-      "Pinot Grigio",
-      "Riesling"
+      "South Korea",
+      "Japan",
+      "Thailand",
+      "Canada"
     ],
     1,
-    "Glera. Finally, research you can put into practice."
+    "Japan. No arguments over who is cooking the turkey."
   ],
   [
-    "Prosecco & Poor Decisions",
-    "Which actress played both a Bond girl in GoldenEye and Jean Grey in X-Men?",
+    "Christmas After Dark",
+    "Which Italian city is traditionally associated with the origin of panettone?",
     [
-      "Halle Berry",
-      "Eva Green",
-      "Famke Janssen",
-      "Rosamund Pike"
+      "Rome",
+      "Naples",
+      "Milan",
+      "Florence"
     ],
     2,
-    "Famke Janssen."
+    "Milan. A very good excuse for cake at breakfast."
   ],
   [
-    "Prosecco & Poor Decisions",
-    "Which perfume was launched by Chanel in 1921?",
+    "Christmas After Dark",
+    "Which nut is the main ingredient in traditional marzipan?",
     [
-      "Coco",
-      "Chance",
-      "Allure",
-      "No. 5"
-    ],
-    3,
-    "Chanel No. 5. Older than everyone's favourite little black dress."
-  ],
-  [
-    "Prosecco & Poor Decisions",
-    "Which singer's real name is Alecia Beth Moore?",
-    [
-      "Pink",
-      "Lady Gaga",
-      "Kesha",
-      "Lorde"
+      "Almond",
+      "Hazelnut",
+      "Walnut",
+      "Pistachio"
     ],
     0,
-    "Pink. No relation to the colour of your cheeks after two glasses."
+    "Almond. The layer everyone seems to have an opinion about."
   ],
   [
-    "The Menopause Made Me Do It",
-    "Which British chocolate bar was formerly called Marathon?",
+    "Christmas After Dark",
+    "What is the German name for mulled wine?",
     [
-      "Mars",
-      "Twix",
-      "Snickers",
-      "Double Decker"
-    ],
-    2,
-    "Snickers. Some of us still refuse to call it that."
-  ],
-  [
-    "The Menopause Made Me Do It",
-    "Which planet has the shortest day, rotating in roughly ten hours?",
-    [
-      "Saturn",
-      "Jupiter",
-      "Mars",
-      "Neptune"
+      "Eierpunsch",
+      "Glühwein",
+      "Schnapps",
+      "Apfelwein"
     ],
     1,
-    "Jupiter. Imagine fitting Christmas dinner into that."
+    "Glühwein. Festive central heating in a mug."
   ],
   [
-    "The Menopause Made Me Do It",
-    "What is the only letter absent from the names of all 50 US states?",
+    "Christmas After Dark",
+    "Which country is associated with the Christmas dessert bûche de Noël?",
     [
-      "X",
-      "Z",
-      "J",
-      "Q"
+      "Belgium",
+      "Austria",
+      "Switzerland",
+      "France"
     ],
     3,
-    "Q. Even Wyoming couldn't help."
-  ],
-  [
-    "The Menopause Made Me Do It",
-    "Which country is home to the world's oldest surviving working mechanical clock, commonly dated to 1386, at Salisbury Cathedral?",
-    [
-      "England",
-      "France",
-      "Italy",
-      "Germany"
-    ],
-    0,
-    "England. Salisbury Cathedral's clock is commonly dated to 1386."
-  ],
-  [
-    "The Menopause Made Me Do It",
-    "What is the collective noun traditionally used for a group of flamingos?",
-    [
-      "A shimmer",
-      "A parade",
-      "A flamboyance",
-      "A sparkle"
-    ],
-    2,
-    "A flamboyance. Also a decent name for this party."
-  ],
-  [
-    "The Menopause Made Me Do It",
-    "Which part of the human body contains the smallest bone?",
-    [
-      "Nose",
-      "Ear",
-      "Hand",
-      "Foot"
-    ],
-    1,
-    "The ear: the stapes. Small but mighty."
+    "France. A chocolate Yule log is always a sensible decision."
   ]
 ]
