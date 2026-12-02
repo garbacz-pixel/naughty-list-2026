@@ -27,14 +27,12 @@ def login():
 @app.get('/api/state')
 def state():
  with db() as c:
-  phase=c.execute('SELECT revealed FROM state').fetchone()['revealed']; revealed=phase>=1; winners=phase>=2; rows=c.execute('SELECT * FROM players').fetchall()
+  revealed=bool(c.execute('SELECT revealed FROM state').fetchone()['revealed']); rows=c.execute('SELECT * FROM players').fetchall()
   me=next((r for r in rows if r['id']==session.get('player')),None)
-  result=dict(revealed=revealed,winners=winners,questions=[q[:3] for q in Q],name=me['name'] if me else None,submitted=bool(me and me['answers']),joined=len(rows),count=sum(bool(r['answers']) for r in rows))
+  result=dict(revealed=revealed,questions=[q[:3] for q in Q],name=me['name'] if me else None,submitted=bool(me and me['answers']),joined=len(rows),count=sum(bool(r['answers']) for r in rows))
   if session.get('host'): result['players']=[dict(name=r['name'],submitted=bool(r['answers'])) for r in rows]
   if revealed:
-   result['key']=[q[3:] for q in Q]
-  if winners:
-   result['scores']=sorted([dict(name=r['name'],score=sum(a==q[3] for a,q in zip(json.loads(r['answers']),Q))) for r in rows if r['answers']],key=lambda r:-r['score']); result['answers']=json.loads(me['answers']) if me and me['answers'] else None
+   result['key']=[q[3:] for q in Q]; result['scores']=sorted([dict(name=r['name'],score=sum(a==q[3] for a,q in zip(json.loads(r['answers']),Q))) for r in rows if r['answers']],key=lambda r:-r['score']); result['answers']=json.loads(me['answers']) if me and me['answers'] else None
   return jsonify(result)
 @app.post('/api/join')
 def join():
@@ -65,15 +63,7 @@ def reveal():
  with db() as c:
   c.execute('SELECT id FROM state WHERE id=1 FOR UPDATE')
   if not c.execute('SELECT COUNT(*) AS n FROM players WHERE answers IS NOT NULL').fetchone()['n']:return jsonify(error='Wait for at least one submission'),409
-  c.execute('UPDATE state SET revealed=1 WHERE revealed=0')
- return jsonify(ok=True)
-@app.post('/api/winners')
-def winners():
- if not session.get('host'):return jsonify(error='Host only'),403
- with db() as c:
-  phase=c.execute('SELECT revealed FROM state WHERE id=1 FOR UPDATE').fetchone()['revealed']
-  if phase<1:return jsonify(error='Reveal answers first'),409
-  c.execute('UPDATE state SET revealed=2 WHERE id=1')
+  c.execute('UPDATE state SET revealed=1')
  return jsonify(ok=True)
 @app.post('/api/reset')
 def reset():
